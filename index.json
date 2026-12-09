@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "sourceName": "Paddy Wagon Source",
-  "lastUpdated": "2026-10-04T17:51:26Z",
+  "lastUpdated": "2026-12-09T01:20:18Z",
   "mods": {
     "paddywagon-traffic": {
       "displayName": "Paddy Wagon",
@@ -34,8 +34,8 @@
           }
         }
       ],
-      "coverArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-paddywagon-traffic/main/docs/img/mod/mod_cover.png",
-      "thumbnailArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-paddywagon-traffic/main/docs/img/mod/mod_cover.png"
+      "coverArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-paddywagon-traffic/main/docs/img/mod/mod_cover_youtube.png",
+      "thumbnailArtUrl": "https://raw.githubusercontent.com/whozghiar/jak2-mod-paddywagon-traffic/main/docs/img/mod/mod_cover_opengoal.png"
     }
   },
   "texturePacks": {}
